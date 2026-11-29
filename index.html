@@ -4,244 +4,202 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Pierre Dumont Roty — Portfolio</title>
+  <meta name="description" content="Portfolio de Pierre Dumont Roty, data analyst et data scientist : économétrie, machine learning, tableaux de bord et automatisation." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link
-    href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Playfair+Display:wght@600&display=swap"
+    href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Newsreader:opsz,wght@6..72,400..600&display=swap"
     rel="stylesheet"
   />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-  <header>
-    <div class="hero-content">
-      <p class="badge-pill">Étudiant M2 • PDR • Portfolio 2025-2026</p>
-      <h1 class="hero-title">Pierre Dumont Roty</h1>
-      <p class="hero-subtitle">
-        Data enthusiast & storyteller : je combine l'analyse statistique, la programmation et le design pour documenter
-        les enjeux sociaux et proposer des solutions concrètes.
+  <a class="skip-link" href="#projets">Aller aux projets</a>
+
+  <div class="shell">
+    <header class="identity">
+      <div>
+        <h1>Pierre Dumont Roty</h1>
+        <p class="role">Data analyst, data scientist : pilotage de la performance et aide à la décision</p>
+      </div>
+      <p class="pitch">
+        Profil hybride économie et data science : rigueur économétrique, analyse statistique et maîtrise technique
+        sur toute la chaîne de la donnée, au service du pilotage de la performance et de l'aide à la décision.
       </p>
-      <div class="hero-cta">
-        <a class="btn-primary" href="#projects">Découvrir mes projets</a>
-        <a class="btn-ghost" href="Fichier/CV Stage PDR.pdf" target="_blank">Télécharger le CV</a>
-      </div>
-      <a class="scroll-cue" href="#projects" aria-label="Faire défiler vers les projets">
-        <span>Faire défiler</span>
-        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
-          <path d="M12 5v14"></path>
-          <path d="M6 13l6 6 6-6"></path>
-        </svg>
-      </a>
-    </div>
-  </header>
-  <main>
-    <section id="projects">
-      <div class="section-heading">
-        <h2>Projets phares</h2>
-        <span>Portfolio • M2, M1 & L3</span>
-      </div>
-      <div class="filter-bar" aria-label="Filtrer les projets">
-        <div class="filter-pill">
-          <button class="filter-button is-active" data-filter="all">Tous</button>
-        </div>
-        <div class="filter-pill">
-          <button class="filter-button" data-filter="M2">M2</button>
-          <a class="filter-link" href="#timeline">Parcours Master 2</a>
-        </div>
-        <div class="filter-pill">
-          <button class="filter-button" data-filter="M1">M1</button>
-          <a class="filter-link" href="M1.html">Projets Master 1</a>
-        </div>
-        <div class="filter-pill">
-          <button class="filter-button" data-filter="L3">L3</button>
-          <a class="filter-link" href="L3.html">Projets Licence 3</a>
-        </div>
-      </div>
-      <div class="project-grid">
-        <article class="project-card" data-filters="M1">
-          <div class="project-thumb">
-            <div class="thumb-logos">
-              <img class="thumb-img" src="images/supergroup-photo.png" alt="Logo Supergroup" />
-              <img class="thumb-img" src="images/mecen.png" alt="Logo MECEN" />
-            </div>
-          </div>
-          <h3>Stage Automatisation E-commerce</h3>
-          <p>
-            SUPERGROUP Paris – Refonte des pipelines de données et automatisation des rapports commerciaux.
-          </p>
-          <a href="Fichier/STAGE_MECEN_2024_2025_DUMONTROTY_Pierre.pdf" target="_blank">
-            Consulter le rapport
-            <svg width="16" height="16" fill="currentColor" viewBox="0 0 16 16">
-              <path d="M1 8h12M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" />
-            </svg>
-          </a>
-        </article>
-        
-        <article class="project-card" data-filters="M1">
-          <div class="project-thumb">
-            <div class="thumb-logos">
-              <img class="thumb-img" src="images/streamlit.png" alt="Logo Streamlit" />
-              <img class="thumb-img" src="images/taxi.jpg" alt="Taxi" />
-            </div>
-          </div>
-          <h3>Application Web Taxi M1</h3>
-          <p>
-            Plateforme Streamlit pour piloter une flotte de taxis : visualisations interactives, scénarios de trajets et suivi des KPI.
-          </p>
-          <a href="https://compagnie-taxi-m1mecen.streamlit.app/" target="_blank">
-            Voir l'application
-            <svg width="16" height="16" fill="currentColor" viewBox="0 0 16 16">
-              <path d="M1 8h12M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" />
-            </svg>
-          </a>
-        </article>
-        <article class="project-card" data-filters="M1">
-          <div class="project-thumb">
-            <div class="thumb-badges">
-              <span class="logo-tag logo-rml">R</span>
-              <span class="logo-tag logo-rml">ML</span>
-            </div>
-          </div>
-          <h3>Machine Learning & Bonheur</h3>
-          <p>
-            Comparaison de modèles (Random Forest, SVM) pour prédire le bien-être subjectif à partir de données qualitatives.
-          </p>
-          <a href="Fichier/Dossier_final_happy.pdf" target="_blank">
-            Lire le rapport
-            <svg width="16" height="16" fill="currentColor" viewBox="0 0 16 16">
-              <path d="M1 8h12M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" />
-            </svg>
-          </a>
-        </article>
-        <article class="project-card" data-filters="M1">
-          <div class="project-thumb">
-            <div class="thumb-logos">
-              <img class="thumb-img" src="images/datagouv.png" alt="Logo data.gouv.fr" />
-            </div>
-          </div>
-          <h3>Analyse Sécurité Routière</h3>
-          <p>
-            Étude factorielle des accidents et conception de dashboards pour sécuriser les infrastructures cyclables autour de Tours.
-          </p>
-          <a href="Fichier/Dossier_final.pdf" target="_blank">
-            Consulter le dossier
-            <svg width="16" height="16" fill="currentColor" viewBox="0 0 16 16">
-              <path d="M1 8h12M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" />
-            </svg>
-          </a>
-        </article>
-        <article class="project-card" data-filters="L3">
-          <div class="project-thumb">
-            <div class="thumb-fallback">Recherche • Santé</div>
-          </div>
-          <h3>Autonomisation politique & santé</h3>
-          <p>
-            Étude des liens entre participation politique féminine et enjeux de santé publique, avec analyses comparatives.
-          </p>
-          <a href="Fichier/Autonomisation politique des femmes et santé - projet collectif L3.pdf" target="_blank">
-            Lire le rapport
-            <svg width="16" height="16" fill="currentColor" viewBox="0 0 16 16">
-              <path d="M1 8h12M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" />
-            </svg>
-          </a>
-        </article>
-        <article class="project-card" data-filters="L3">
-          <div class="project-thumb">
-            <div class="thumb-fallback">Statistiques • R</div>
-          </div>
-          <h3>Analyse de données d'enquête</h3>
-          <p>
-            Traitement complet d’un sondage (Chi², corrélations, visualisations) auprès de 208 étudiants.
-          </p>
-          <a href="Fichier/Projet-R.html" target="_blank">
-            Consulter l'analyse
-            <svg width="16" height="16" fill="currentColor" viewBox="0 0 16 16">
-              <path d="M1 8h12M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" />
-            </svg>
-          </a>
-        </article>
-        <article class="project-card" data-filters="L3">
-          <div class="project-thumb">
-            <div class="thumb-fallback">Collab • Éco</div>
-          </div>
-          <h3>Projet collaboratif économétrique</h3>
-          <p>
-            Travail en équipe sur méthodes économétriques et visualisations dynamiques pour une démarche collective.
-          </p>
-          <a href="Fichier/DumontRoty_Henri_Mynasian.html" target="_blank">
-            Voir le projet
-            <svg width="16" height="16" fill="currentColor" viewBox="0 0 16 16">
-              <path d="M1 8h12M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" />
-            </svg>
-          </a>
-        </article>
-      </div>
-    </section>
 
-    <section id="timeline">
-      <div class="section-heading">
-        <h2>Parcours</h2>
-        <span>Du terrain à la data</span>
-      </div>
-      <div class="timeline">
-        <div class="timeline-item">
-          <div>2025 - 2026</div>
-          <div class="timeline-item-content">
-            <p class="badge-pill">Master 2 • Data & Analyse avancée</p>
-            <p>Projets de synthèse, mémoire et mise en production d'outils data pour des partenaires externes.</p>
-          </div>
-        </div>
-        <div class="timeline-item">
-          <div>2024 - 2025</div>
-          <div class="timeline-item-content">
-            <p class="badge-pill">Stage à SUPERGROUP Paris</p>
-            <p>Automatisation des rapports e-commerce, déploiement de pipelines SQL & R.</p>
-          </div>
-        </div>
-        <div class="timeline-item">
-          <div>2023 - 2024</div>
-          <div class="timeline-item-content">
-            <p class="badge-pill">Master 1 • Data & Analyse</p>
-            <p>Conception d'applications Streamlit et modélisations prédictives pour des clients publics.</p>
-          </div>
-        </div>
-        <div class="timeline-item">
-          <div>2019 - 2021</div>
-          <div class="timeline-item-content">
-            <p class="badge-pill">Licence 3 • Université de Tours</p>
-            <p>Projets en sciences sociales et visualisation, analyse territoriale des politiques publiques.</p>
-          </div>
-        </div>
-      </div>
-    </section>
+      <nav class="site-nav" aria-label="Navigation">
+        <ul>
+          <li><a href="index.html" aria-current="page">Accueil</a></li>
+          <li><a href="projets.html">Projets</a></li>
+          <li><a href="#parcours">Parcours</a></li>
+          <li><a href="#competences">Compétences</a></li>
+        </ul>
+      </nav>
 
-    <section id="contacts">
-      <div class="section-heading">
-        <h2>Connectons-nous</h2>
-        <span>Disponible pour collaborations</span>
+      <div class="identity-contact">
+        <a class="btn btn-solid" href="Fichier/CV Stage PDR.pdf" target="_blank" rel="noopener">Télécharger le CV</a>
+        <ul>
+          <li><a href="mailto:dumontroty.pro@gmail.com">dumontroty.pro@gmail.com</a></li>
+          <li><a href="https://www.linkedin.com/in/pierre-dumont-roty/" target="_blank" rel="noopener">LinkedIn</a></li>
+          <li><a href="https://github.com/Dumont-Roty" target="_blank" rel="noopener">github.com/Dumont-Roty</a></li>
+        </ul>
       </div>
-      <div class="contact-grid">
-        <article class="project-card" style="min-height: 180px;">
-          <h3>Email</h3>
-          <p>dumontroty.pro@gmail.com</p>
-          <a href="mailto:dumontroty.pro@gmail.com">Envoyer un message</a>
-        </article>
-        <article class="project-card" style="min-height: 180px;">
-          <h3>Télécharger</h3>
-          <p>Mon CV stage actualisé + dossiers de projets.</p>
-          <a href="Fichier/CV Stage PDR.pdf" target="_blank">Télécharger le PDF</a>
-        </article>
-        <article class="project-card" style="min-height: 180px;">
-          <h3>Restez informé</h3>
-          <p>Suivez les mises à jour et projets sur GitHub / réseaux.</p>
-          <a href="https://github.com/Dumont-Roty" target="_blank">Voir mon GitHub</a>
-        </article>
-      </div>
-    </section>
-  </main>
-  <footer>
-    © 2025 Pierre Dumont Roty — Portfolio inspiré par les expériences Awwwards.
-  </footer>
+    </header>
+
+    <main class="content" id="main">
+      <section id="projets" aria-labelledby="h-projets">
+        <div class="block-head">
+          <h2 id="h-projets">Projets phares</h2>
+          <a href="projets.html">Tous les projets universitaires</a>
+        </div>
+
+        <!-- ================= PROJETS PHARES (3 maximum, les plus solides) ================= -->
+        <div class="features">
+
+          <!--
+            AJOUTER UN PROJET M2 EN VEDETTE : copier le bloc ci-dessous ici, tout en haut,
+            puis retirer un projet phare plus ancien (le déplacer dans « Autres projets »).
+
+            <article class="feature" data-level="M2">
+              <div class="plate">
+                <img src="images/mon-image.png" alt="Description de l'image" />
+              </div>
+              <div>
+                <div class="feature-meta"><span class="level lvl-m2">M2</span><span>Cadre : cours, stage, projet pour un partenaire</span></div>
+                <h3>Titre du projet</h3>
+                <p>Le problème traité, ce que vous avez fait, le résultat (un chiffre si possible).</p>
+                <ul class="tools"><li>Python</li><li>SQL</li></ul>
+                <div class="links">
+                  <a href="Fichier/mon-rapport.pdf" target="_blank" rel="noopener">Lire le rapport<span class="kind">PDF</span></a>
+                  <a href="https://github.com/Dumont-Roty/mon-repo" target="_blank" rel="noopener">Voir le code<span class="kind">GitHub</span></a>
+                </div>
+              </div>
+            </article>
+          -->
+
+          <article class="feature feature--text" data-level="M2">
+            <div>
+              <div class="feature-meta">
+                <span class="level lvl-m2">M2</span>
+                <span>Projet universitaire avec Latitudes, 2025-2026</span>
+                <span class="award">1re place, hackathon ODU</span>
+              </div>
+              <h3>Bordeaux Métropole résilience</h3>
+              <p>Structuration de données ouvertes et création d'un tableau de bord interactif qui évalue la vulnérabilité d'un établissement public aux risques industriels et écologiques, avec soutenance devant un jury professionnel. Distinctions : 1re place au hackathon ODU, prix « Prévention des risques » et prix de la meilleure réutilisation.</p>
+              <ul class="tools"><li>Python</li><li>Dash</li><li>Open data</li><li>Hugging Face Spaces</li></ul>
+              <div class="links">
+                <a href="https://huggingface.co/spaces/SkooterElec/Bordeaux-Metropole_Latitudes" target="_blank" rel="noopener">Voir le dashboard<span class="kind">en ligne</span></a>
+              </div>
+            </div>
+          </article>
+
+          <article class="feature feature--text" data-level="M2">
+            <div>
+              <div class="feature-meta"><span class="level lvl-m2">M2</span><span>Projet universitaire, 2025-2026</span></div>
+              <h3>Prédiction d'une note Letterboxd</h3>
+              <p>Collecte des pages de films par web scraping, structuration de la base et modélisation en deep learning. Dans l'application, l'utilisateur compose un film fictif (casting, caractéristiques) et obtient la note estimée.</p>
+              <ul class="tools"><li>Python</li><li>Web scraping</li><li>Deep learning</li><li>Streamlit</li></ul>
+              <div class="links">
+                <a href="https://ml-letterboxd-movie-rates.streamlit.app/Estimateur_Letterboxd" target="_blank" rel="noopener">Ouvrir l'application<span class="kind">en ligne</span></a>
+              </div>
+            </div>
+          </article>
+
+          <article class="feature" data-level="M1">
+            <div class="plate">
+              <img src="images/supergroup-photo.png" alt="Logo Supergroup" />
+              <img src="images/mecen.png" alt="Logo MECEN" />
+            </div>
+            <div>
+              <div class="feature-meta"><span class="level lvl-m1">M1</span><span>Stage, avril-août 2025</span></div>
+              <h3>Data e-commerce chez SUPERGROUP</h3>
+              <p>Conception et déploiement d'une application d'optimisation des visuels produits pour améliorer la qualité du catalogue, automatisation de la préparation des fichiers produits avec contrôle de cohérence, documentation technique et formation des utilisateurs.</p>
+              <ul class="tools"><li>Python</li><li>Automatisation</li><li>Documentation</li></ul>
+              <div class="links">
+                <a href="Fichier/STAGE_MECEN_2024_2025_DUMONTROTY_Pierre.pdf" target="_blank" rel="noopener">Consulter le rapport<span class="kind">PDF</span></a>
+              </div>
+            </div>
+          </article>
+
+
+        </div>
+
+        <div class="links more">
+          <a href="projets.html">Voir tous les projets universitaires<span class="kind">master 2, master 1, licence</span></a>
+        </div>
+      </section>
+
+      <section id="parcours" aria-labelledby="h-parcours">
+        <div class="block-head">
+          <h2 id="h-parcours">Parcours</h2>
+        </div>
+        <div class="path">
+          <div class="path-item">
+            <time>avril 2025 - janv. 2026</time>
+            <div>
+              <h3>Data analyst, data scientist chez Mon-Marché, Paris</h3>
+              <p>Modèle XGBoost qui anticipe le décrochage client pour prioriser les campagnes de fidélisation. Segmentation comportementale (ACM et clustering) identifiant 4 profils clients. Extraction des données en SQL et Python, suivi des KPI et recommandations pour les équipes métiers. Automatisation du suivi des churners avec GitHub Actions et alertes Slack.</p>
+            </div>
+          </div>
+          <div class="path-item">
+            <time>avril - août 2025</time>
+            <div>
+              <h3>Data e-commerce chez SUPERGROUP, Paris</h3>
+              <p>Application d'optimisation des visuels produits, automatisation de la préparation des fichiers produits avec contrôle de cohérence, documentation technique et formation des utilisateurs.</p>
+            </div>
+          </div>
+          <div class="path-item">
+            <time>2024-2026</time>
+            <div>
+              <h3>Master économie de l'entreprise et des marchés, parcours économie et data</h3>
+              <p>Université de Tours. Programmation (R, Python, SQL, LaTeX), économétrie, statistiques, datamining, machine learning, web scraping, supply chain, analyse des marchés.</p>
+            </div>
+          </div>
+          <div class="path-item">
+            <time>2021-2024</time>
+            <div>
+              <h3>Licence d'économie</h3>
+              <p>Université de Tours. Microéconomie, macroéconomie, statistiques, économétrie et méthodes quantitatives.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="competences" aria-labelledby="h-competences">
+        <div class="block-head">
+          <h2 id="h-competences">Compétences</h2>
+        </div>
+        <div class="path skills">
+          <div class="path-item">
+            <h3>Langages et analyse</h3>
+            <p>SQL, Python, R / R Markdown, Excel, LaTeX, statistiques, économétrie, machine learning, deep learning, datamining.</p>
+          </div>
+          <div class="path-item">
+            <h3>Data et automatisation</h3>
+            <p>dbt, ETL, GitHub Actions, automatisation de reporting et d'alertes (Slack), web scraping, structuration de bases, pilotage.</p>
+          </div>
+          <div class="path-item">
+            <h3>Analytics, BI et visualisation</h3>
+            <p>Amplitude, tableaux de bord décisionnels, Power BI, Tableau, Streamlit, Dash, R Shiny.</p>
+          </div>
+          <div class="path-item">
+            <h3>Outils</h3>
+            <p>Git / GitHub, Slack, outils LLM / Copilot (productivité, relecture et documentation de code).</p>
+          </div>
+          <div class="path-item">
+            <h3>Langues</h3>
+            <p>Français (langue maternelle), anglais (C1, courant).</p>
+          </div>
+          <div class="path-item">
+            <h3>Centres d'intérêt</h3>
+            <p>Musique (pratique instrumentale, concerts), sport (sport automobile, basketball), jeux vidéo.</p>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <footer class="site-footer">© 2026 Pierre Dumont Roty</footer>
   <script src="main.js"></script>
 </body>
 </html>
